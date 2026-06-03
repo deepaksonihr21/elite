@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Deepak WebCrafts | Client Journey</title>
+    
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Syncopate:wght@700&family=Plus+Jakarta+Sans:wght@300;500;800&display=swap" rel="stylesheet">
+    
+    <style>
+        :root { --accent: #bc13fe; --bg: #000; --text: #fff; }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { background: var(--bg); color: var(--text); font-family: 'Plus Jakarta Sans', sans-serif; overflow-x: hidden; }
+
+        /* --- 1. HOOK (ENTRY IMPACT) --- */
+        .hook-section { height: 100vh; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; padding: 20px; }
+        .hook-text { font-family: 'Syncopate'; font-size: clamp(1rem, 4vw, 1.5rem); margin-bottom: 20px; opacity: 0; letter-spacing: 2px; }
+        .hook-diff { font-family: 'Syncopate'; font-size: clamp(1.5rem, 6vw, 3.5rem); color: var(--accent); opacity: 0; }
+
+        /* --- 2. PROBLEM & REALITY SLAP --- */
+        .scroll-section { min-height: 100vh; padding: 150px 20px; display: flex; flex-direction: column; align-items: center; text-align: center; }
+        .stagger-text { font-size: clamp(1.2rem, 3vw, 2.2rem); font-weight: 300; margin-bottom: 30px; color: #888; }
+        .bold-impact { font-family: 'Syncopate'; font-size: clamp(2rem, 8vw, 5rem); line-height: 1; margin: 60px 0; }
+
+        /* --- 3. SHOWCASE CARDS (HORIZONTAL) --- */
+        .horizontal-container { overflow: hidden; background: #050505; padding: 100px 0; }
+        .card-wrapper { display: flex; gap: 40px; padding: 0 100px; width: fit-content; }
+        .showcase-card { 
+            width: 350px; background: #0a0a0a; border: 1px solid #1a1a1a; padding: 50px; border-radius: 20px;
+            transition: 0.3s; flex-shrink: 0;
+        }
+        .showcase-card h3 { font-family: 'Syncopate'; color: var(--accent); margin-bottom: 20px; font-size: 1rem; }
+        .showcase-card p { color: #888; line-height: 1.6; }
+
+        /* --- 4. CTA & SOCIAL --- */
+        .final-cta { padding: 150px 20px; text-align: center; background: radial-gradient(circle at bottom, #1a0033 0%, #000 100%); }
+        .glow-btn { 
+            display: inline-block; padding: 25px 60px; background: var(--accent); color: #fff; text-decoration: none;
+            border-radius: 5px; font-weight: 800; font-size: 1rem; text-transform: uppercase; letter-spacing: 2px;
+            position: relative; box-shadow: 0 0 20px rgba(188, 19, 254, 0.4);
+        }
+        
+        .social-minimal { display: flex; justify-content: center; gap: 40px; margin-top: 60px; }
+        .social-minimal a { color: #444; text-decoration: none; font-size: 0.8rem; font-family: 'Syncopate'; transition: 0.3s; }
+        .social-minimal a:hover { color: var(--accent); }
+
+        footer { padding: 50px; text-align: center; color: #111; font-family: 'Syncopate'; font-size: 0.6rem; letter-spacing: 5px; }
+
+        /* Helper Classes */
+        .reveal { opacity: 0; transform: translateY(30px); }
+    </style>
+</head>
+<body>
+
+    <!-- 1. HOOK SECTION -->
+    <section class="hook-section">
+        <p class="hook-text" id="h1">Most websites look good.</p>
+        <p class="hook-text" id="h2">Very few bring clients.</p>
+        <h2 class="hook-diff" id="h3">This is the difference.</h2>
+    </section>
+
+    <!-- 2. PROBLEM HIT -->
+    <section class="scroll-section">
+        <p class="reveal stagger-text">You post content.</p>
+        <p class="reveal stagger-text">You get views.</p>
+        <p class="reveal stagger-text">But no serious inquiries.</p>
+        <p class="reveal" style="color: var(--accent); font-weight: 800; margin-top: 20px;">Because your website doesn’t build trust.</p>
+        
+        <h2 class="bold-impact" id="zoom-text">People judge your business in 3 seconds.</h2>
+        
+        <p class="reveal" style="font-size: 1.5rem;">If it looks average,<br>you get treated average.</p>
+    </section>
+
+    <!-- 3. SOLUTION INTRO -->
+    <section class="scroll-section" style="background: #050505;">
+        <h2 class="reveal" style="font-family: 'Syncopate'; margin-bottom: 20px;">I build websites that <br>position you as authority.</h2>
+        <p class="reveal">Not just design. A system that turns attention into clients.</p>
+    </section>
+
+    <!-- 4. MINI SHOWCASE (HORIZONTAL) -->
+    <div class="horizontal-container">
+        <div class="card-wrapper">
+            <div class="showcase-card">
+                <h3>First Impression</h3>
+                <p>Designed to command respect the second a visitor lands. No distractions.</p>
+            </div>
+            <div class="showcase-card">
+                <h3>Trust Build</h3>
+                <p>Clean structure and clarity that turns skeptics into believers.</p>
+            </div>
+            <div class="showcase-card">
+                <h3>Conversion</h3>
+                <p>Engineered to guide every visitor toward one single action: Inquiring.</p>
+            </div>
+            <div class="showcase-card" style="border: 1px dashed #333;">
+                <h3>Your Result</h3>
+                <p>A 24/7 sales machine that scales with your growth.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- 5. PROOF & EDGE -->
+    <section class="scroll-section">
+        <p class="reveal" style="font-family: 'Syncopate'; letter-spacing: 5px; color: var(--accent);">Built for creators & growing brands</p>
+        <h2 class="reveal" style="margin: 40px 0;">Focused on real results, not just visuals</h2>
+        
+        <div style="margin-top: 50px; text-align: left; max-width: 500px; border-left: 2px solid var(--accent); padding-left: 30px;">
+            <p class="reveal" style="margin-bottom: 10px;">No tech background.</p>
+            <p class="reveal" style="margin-bottom: 10px;">No shortcuts.</p>
+            <p class="reveal" style="font-weight: 800;">Just skill, consistency, and execution.</p>
+        </div>
+    </section>
+
+    <!-- 6. FINAL CLOSE -->
+    <section class="final-cta">
+        <h2 class="reveal" style="font-family: 'Syncopate'; margin-bottom: 40px;">If your website isn’t converting,<br>it’s costing you clients.</h2>
+        
+        <a href="https://maintenance.deepakstudio.xyz" class="glow-btn" id="pulse-btn">View Pricing & Get Started</a>
+
+        <div class="social-minimal">
+            <a href="https://instagram.com/deepaksonihr21">INSTAGRAM</a>
+            <a href="mailto:deepakwebcrafts@gmail.com">GMAIL</a>
+        </div>
+    </section>
+
+    <footer>DEEPAKWEBCRAFTS • MMXXVI</footer>
+
+    <script>
+        gsap.registerPlugin(ScrollTrigger);
+
+        // 1. Hook Animation
+        const tl = gsap.timeline();
+        tl.to("#h1", { opacity: 1, duration: 1, delay: 0.5 })
+          .to("#h2", { opacity: 1, duration: 1 })
+          .to("#h3", { opacity: 1, scale: 1.1, duration: 1.2, ease: "back.out" });
+
+        // 2. Scroll Reveal
+        gsap.utils.toArray(".reveal").forEach(text => {
+            gsap.to(text, {
+                scrollTrigger: { trigger: text, start: "top 85%" },
+                opacity: 1, y: 0, duration: 1
+            });
+        });
+
+        // 3. Zoom Impact Text
+        gsap.from("#zoom-text", {
+            scrollTrigger: { trigger: "#zoom-text", start: "top 80%", end: "top 20%", scrub: true },
+            scale: 0.8, opacity: 0.2
+        });
+
+        // 4. Horizontal Scroll Cards
+        gsap.to(".card-wrapper", {
+            scrollTrigger: {
+                trigger: ".horizontal-container",
+                start: "top top",
+                end: () => "+=" + document.querySelector(".card-wrapper").offsetWidth,
+                scrub: 1,
+                pin: true,
+            },
+            x: "-50%",
+            ease: "none"
+        });
+
+        // 5. Button Pulse
+        gsap.to("#pulse-btn", { scale: 1.05, repeat: -1, yoyo: true, duration: 0.8, ease: "sine.inOut" });
+    </script>
+</body>
+</html>
